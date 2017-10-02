@@ -42,4 +42,8 @@ The TypeScript project started around 2011 to address these concerns.
 
 ### TypeScript vs other Tools viz. CoffeeScript, Clojure Compiler 
 
- 
+##### Clojure
+
+ * Clojure uses `comments` for optional type annotations.
+ * This is not intuitive, hard to make a complete type system, and make types depend on one another. 
+   Also it is very verbose, looks ugly.
