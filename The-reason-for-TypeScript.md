@@ -28,6 +28,17 @@ The TypeScript project started around 2011 to address these concerns.
 
 ### The argument for TypeScript
 
-* Have great tooling by providing static type information.  
+* Have great tooling and tooling experience by providing static type information.  
+
+### No cost to TypeScript
+
+* It is just a tool. Only exists for static verification and tooling experience at Development time.
+* It all compiles down to JavaScript. And all the type annotation stuff is removed from.
+* TypeScript does not include a runtime library.
+
+### TypeScript vs EcmaScript 6
 
 
+### TypeScript vs other Tools viz. CoffeeScript, ClosureScript 
+
+ 
