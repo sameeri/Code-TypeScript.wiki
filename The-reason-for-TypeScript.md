@@ -35,10 +35,11 @@ The TypeScript project started around 2011 to address these concerns.
 * It is just a tool. Only exists for static verification and tooling experience at Development time.
 * It all compiles down to JavaScript. And all the type annotation stuff is removed from.
 * TypeScript does not include a runtime library.
+* It has optional type annotations.
 
 ### TypeScript vs EcmaScript 6
 
 
-### TypeScript vs other Tools viz. CoffeeScript, ClosureScript 
+### TypeScript vs other Tools viz. CoffeeScript, Clojure Compiler 
 
  
