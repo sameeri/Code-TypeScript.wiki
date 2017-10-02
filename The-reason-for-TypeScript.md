@@ -47,3 +47,12 @@ The TypeScript project started around 2011 to address these concerns.
  * Clojure uses `comments` for optional type annotations.
  * This is not intuitive, hard to make a complete type system, and make types depend on one another. 
    Also it is very verbose, looks ugly.
+
+  > Why not make such things part of the language itself and avoid such visual disturbances?
+
+##### CoffeeScript
+
+ * It is a language in itself. You have to learn a whole new language.
+ * Also has the basic root problem - No Static type information.
+
+ > You already know JavaScript! You do not know the extensions. If you are an ES6 developer, you will immediately find comfort in the concepts. :)
