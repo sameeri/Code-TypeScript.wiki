@@ -79,4 +79,6 @@ Another strong case is at the time, there is no common language or facility to h
 
 TypeScript thus provides a way to establish a vocabulary/vernacular/nomenclature.
 
+### Focus on Developer productivity
+
 
