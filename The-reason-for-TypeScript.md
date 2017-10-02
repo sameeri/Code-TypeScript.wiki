@@ -57,8 +57,21 @@ The TypeScript project started around 2011 to address these concerns.
 
  > You already know JavaScript! You do not know the extensions. If you are an ES6 developer, you will immediately find comfort in the concepts. :)
 
-
 ### How to migrate existing JavaScript to TypeScript
 
 It is not super difficult. You just rename your files to a `.ts` extension. But you might have some errors since  TypeScript provides a linter. So the linter might throw some errors.
+
+### But, maybe you need not migrate your JS Code to TS at all!
+
+**WHAT?**
+
+TypeScript provides a mechanism called declaration (also read definition) files. You can specify static type information for your library using these declaration files. And let your existing JavaScript code be. 
+
+The declaration files take a `.d.ts` extension. It is like an `IDL`, but reads nicer than that.
+
+The TypeScript team has in fact created various definition files for the browser DOM, the JavaScript runtime's library, Node.js, jQuery.
+
+The library authors can still write code in JavaScript but can facilitate TypeScript developers by providing the static type information definition files.
+
+Since there is no cost associated with runtime, it is all for free and to increase the developer's experience.
 
