@@ -77,6 +77,6 @@ Since there is no cost associated with runtime, it is all for free and to increa
 
 Another strong case is at the time, there is no common language or facility to help us with knowing what is in a library. The only way to do it would be to look at source code and figure out or look at some documentation website.
 
-
+TypeScript thus provides a way to establish a vocabulary/vernacular/nomenclature.
 
 
