@@ -56,3 +56,9 @@ The TypeScript project started around 2011 to address these concerns.
  * Also has the basic root problem - No Static type information.
 
  > You already know JavaScript! You do not know the extensions. If you are an ES6 developer, you will immediately find comfort in the concepts. :)
+
+
+### How to migrate existing JavaScript to TypeScript
+
+It is not super difficult. You just rename your files to a `.ts` extension. But you might have some errors since  TypeScript provides a linter. So the linter might throw some errors.
+
