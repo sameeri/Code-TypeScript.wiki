@@ -1,8 +1,8 @@
 Saibaba Vinayakaya Namaha! Saraswati devi
 
-### TypeScript Users
+### Courses
 
-http://www.typescriptlang.org/community/friends.html
+### Books
 
 ### Thoughts from Teams 
 
