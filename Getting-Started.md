@@ -201,4 +201,19 @@ To read this,
 
 ### Writing some code
 
+To observe the compiler doing stuff and its benefits, we have to write some code.
+So just lets do that!
+
+Write some code. Makes me happy! 
+
+```ts
+console.log('Hello Sameeri');
+```
+
+Just a simple program. Nothing fancy. I am writing stuff to the console.
+
+Save it to a file and name it whatever, but with an extension of `.ts`
+
+> Note: The extension is in place to help us identify the nature of its contents. Its idiomatic. Its for humans. If you were evil, you could name the file dr.evil. The compiler does not care. 
+
 brandon-laptop:Code-TypeScript sameeri$ 
