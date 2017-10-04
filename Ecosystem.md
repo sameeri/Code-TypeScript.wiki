@@ -17,3 +17,9 @@ https://github.com/Microsoft/TypeScript/blob/master/doc/spec.md
 ### Twitter
 
 https://twitter.com/typescriptlang
+
+### Who uses TypeScript? aka Friends of TypeScript
+
+### TypeScript Users
+
+http://www.typescriptlang.org/community/friends.html
