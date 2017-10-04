@@ -273,4 +273,10 @@ In this process of conversion, it might check and see if you have written code i
 
 So, one might ask the question, Why? Why do we need a whole new language, if it is going to write JavaScript code? Can we not write JavaScript code itself? 
 
-These are good questions and so we should continue reading and meditating!
+These are great questions.
+
+Indeed. Why?
+
+Thus, We have to understood the motivations and reasoning behind the design of the language.
+
+And so we should continue reading and meditating!
