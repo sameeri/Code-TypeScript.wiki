@@ -2,7 +2,7 @@ Saibaba Vinayakaya namaha! Saraswati devi
 
 ### Motivation
 
-Okay! So you are all excited and want to create TypeScript programs. You have understood the motivations and reasoning behind the design of the language and you want to get started. On and Running! 
+Okay! So you are all excited and want to create TypeScript programs. You were told by someone that TypeScript is cool and this and that and that too. So you just want to write TypeScipt code and you want to be On and Running! 
 
 ### Installing TypeScript
 
