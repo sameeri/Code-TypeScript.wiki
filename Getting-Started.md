@@ -238,10 +238,19 @@ tsc hello.ts
 
 And..... nothing?
 
-Well, if there is not output from the compiler, then, thats good news. We are in good shape.
+Well, not exactly.
+
+If there is not output from the compiler, then, thats good news. We are in good shape.
 
 You should find a file called `hello.js` spit out. You can make sure by typing `ls` or navigating to your folder structure.
 
+```sh
+brandon-laptop:Code-TypeScript sameeri$ ls
+README.md	dr.evil		hello.js	hello.ts
+```
+
+That's it! 
+
+You can see the contents of the JavaScript code emitted out by the compiler.
 
 
-brandon-laptop:Code-TypeScript sameeri$ 
