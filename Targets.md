@@ -61,7 +61,7 @@ class Book {
 }
 ```
 
-### Reasoning
+### Thoughts
 
 This gives us a fundamental difference between the previous versions of JavaScript (ES3, ES5) and the newer and extended versions (ES2015 or ES6, ES2016, ES2017, ESNEXT).
 
@@ -69,6 +69,10 @@ Previously the `class` construct has not been supported by JavaScript.
 
 There was a need for such a construct, because the community wanted it.
 
-To achieve this kind of functionality, the community adopted `patterns`. These are well known.
+To achieve this kind of functionality, the community adopted `patterns`. 
 
-The standards 
+These are well known.
+
+The standards committee started seeing such patterns and listening to the community. So in ES2015(ES6), they introduced the `class` construct.
+
+
