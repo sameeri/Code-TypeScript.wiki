@@ -4,6 +4,8 @@ Saibaba Vinayakaya namaha! Saraswati devi
 
 Okay! So you are all excited and want to create TypeScript programs. You were told by someone that TypeScript is cool and this and that and that too. So you just want to write TypeScipt code and you want to be On and Running! 
 
+Awesome! Welcome. I share that excitement too. 
+
 ### Installing TypeScript
 
 The first step is to install TypeScript.
