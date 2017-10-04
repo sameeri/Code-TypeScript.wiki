@@ -253,4 +253,16 @@ That's it!
 
 You can see the contents of the JavaScript code emitted out by the compiler.
 
+### Why does it not run the code? aka Understanding TypeScript
 
+The TypeScript compiler has a purpose in life. 
+
+> The typescript compiler takes in a bunch of typescript code (as files) and output JavaScript code. 
+
+It is a tool to take code written in one language and write code in another language.
+
+It is a compiler. Not a runtime or an execution environment.
+
+So, one might ask the question, Why? Why do we need a whole new language, if it is going to write JavaScript code? Can we not write JavaScript code itself? 
+
+These are good questions and so we should continue reading and meditating!
