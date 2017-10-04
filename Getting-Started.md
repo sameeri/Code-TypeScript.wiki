@@ -214,6 +214,34 @@ Just a simple program. Nothing fancy. I am writing stuff to the console.
 
 Save it to a file and name it whatever, but with an extension of `.ts`
 
-> Note: The extension is in place to help us identify the nature of its contents. Its idiomatic. Its for humans. If you were evil, you could name the file dr.evil. The compiler does not care. 
+#### A note on extensions
+
+In many languages, the role of the file extension is to help us identify the nature of its contents. Its idiomatic. Its for humans. If you were evil, you could name the file dr.evil. The compiler does not care. About its name or extension.
+
+However if you do the same with TypeScript, you will notice two things
+
+* Your editor will not show you any syntax highlighting, auto complete/intelli-sense stuff.
+* The compiler will not compile. As it expects a file extension to be one of `['.ts', '.tsx', '.d.ts']`
+
+```sh
+brandon-laptop:Code-TypeScript sameeri$ tsc dr.evil
+error TS6054: File 'dr.evil' has unsupported extension. The only supported extensions are '.ts', '.tsx', '.d.ts'.
+```
+
+So, note that the extension is important to the compiler. Just make it happy!
+
+Assuming that you named the file something like `hello.ts`, 
+
+```sh
+tsc hello.ts
+```
+
+And..... nothing?
+
+Well, if there is not output from the compiler, then, thats good news. We are in good shape.
+
+You should find a file called `hello.js` spit out. You can make sure by typing `ls` or navigating to your folder structure.
+
+
 
 brandon-laptop:Code-TypeScript sameeri$ 
