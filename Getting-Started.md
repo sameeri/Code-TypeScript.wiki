@@ -8,7 +8,7 @@ Okay! So you are all excited and want to create TypeScript programs. You were to
 
 The first step is to install TypeScript.
 
-We can install TypeScript as an npm module. The module is called [typescript]()
+We can install TypeScript as an npm module. The module is called [typescript](https://www.npmjs.com/package/typescript)
 
 Thus there is an inherent dependency on `node` and `npm`.
 
