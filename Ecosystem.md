@@ -21,3 +21,7 @@ https://twitter.com/typescriptlang
 ### Who uses TypeScript? aka Friends of TypeScript
 
 http://www.typescriptlang.org/community/friends.html
+
+### Open Source libraries written in TypeScript
+
+https://github.com/trending/typescript
